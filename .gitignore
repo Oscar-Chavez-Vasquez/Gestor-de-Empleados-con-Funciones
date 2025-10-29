@@ -1,0 +1,16 @@
+# Entornos Virtuales de Python (VITAL)
+venv/
+env/
+
+# Archivos de Bytecode y cache de Python
+__pycache__/
+*.pyc
+*.o
+*.so
+
+# Archivos de Logs
+*.log
+
+# Archivos del sistema operativo
+.DS_Store # macOS
+Thumbs.db # Windows
